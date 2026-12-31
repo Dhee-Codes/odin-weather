@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    font-family: system-ui, sans-serif;
+    color: #f4f7fb;
+    background: linear-gradient(160deg, #1b2a4a, #3d5a80) fixed;
+}
+
+.app {
+    display: grid;
+    gap: 1rem;
+    max-width: 32rem;
+    margin: 0 auto;
+}
+
+#search-form {
+    display: flex;
+    gap: 0.5rem;
+}
+
+input[type="text"],
+button {
+    font: inherit;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 0.75rem;
+}
+
+#search-input {
+    flex: 1;
+    min-width: 0;
+}
+
+button {
+    background: #ffd166;
+    color: #1b2a4a;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.unit-toggle {
+    display: flex;
+    justify-self: end;
+    border: none;
+    border-radius: 999px;
+    padding: 0.25rem;
+    background: rgb(255 255 255 / 0.12);
+}
+
+.unit-toggle input {
+    position: absolute;
+    opacity: 0;
+}
+
+.unit-toggle span {
+    display: block;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.unit-toggle input:checked + span {
+    background: #f4f7fb;
+    color: #1b2a4a;
+}
+
+.unit-toggle input:focus-visible + span {
+    outline: 2px solid #ffd166;
+}
+
+.card {
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+    background: rgb(255 255 255 / 0.12);
+}
+
+.current {
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.25rem;
+}
+
+h2 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.temp {
+    font-size: 4.5rem;
+    font-weight: 700;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+dt,
+.low {
+    font-size: 0.85rem;
+    opacity: 0.75;
+}
+
+dd {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.forecast {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(4rem, 1fr);
+    gap: 0.5rem;
+    overflow-x: auto;
+    list-style: none;
+}
+
+.forecast li {
+    display: grid;
+    justify-items: center;
+    gap: 0.25rem;
+    padding: 0.75rem 0.5rem;
+    border-radius: 0.75rem;
+    background: rgb(255 255 255 / 0.1);
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
